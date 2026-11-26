@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="220" viewBox="0 0 580 220">
+  <defs>
+    <linearGradient id="bord" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#84cc16"/><stop offset="1" stop-color="#16a34a"/>
+    </linearGradient>
+    <linearGradient id="lueur" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <clipPath id="cl"><rect x="2" y="2" width="576" height="216" rx="18"/></clipPath>
+  </defs>
+  <style>
+    .reflet{animation:passe 5s ease-in-out infinite}
+    .emoji{transform-origin:520px 52px;animation:flotte 3s ease-in-out infinite}
+    @keyframes passe{0%{transform:translateX(-600px)}60%,100%{transform:translateX(700px)}}
+    @keyframes flotte{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+  </style>
+  <rect x="1" y="1" width="578" height="218" rx="19" fill="url(#bord)"/>
+  <rect x="3" y="3" width="574" height="214" rx="17" fill="#0d1117"/>
+  <g clip-path="url(#cl)"><rect class="reflet" x="0" y="0" width="160" height="220" fill="url(#lueur)" transform="skewX(-20)"/></g>
+  <text class="emoji" x="500" y="66" font-size="40">⛏️</text>
+  <text x="28" y="58" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-weight="800" font-size="28" fill="#f8fafc">Minecraft Java</text>
+  
+  <text x="28" y="98" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94a3b8">Serveurs Java : plugins, maps PvP,</text><text x="28" y="122" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94a3b8">interfaces et économie en jeu.</text>
+  <g transform="translate(28 170)"><rect width="120" height="30" rx="15" fill="#ffffff10" stroke="#ffffff22"/><text x="60" y="20" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e2e8f0">Java</text></g><g transform="translate(160 170)"><rect width="120" height="30" rx="15" fill="#ffffff10" stroke="#ffffff22"/><text x="60" y="20" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e2e8f0">Paper</text></g><g transform="translate(292 170)"><rect width="120" height="30" rx="15" fill="#ffffff10" stroke="#ffffff22"/><text x="60" y="20" text-anchor="middle" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="14" fill="#e2e8f0">Maps</text></g>
+</svg>

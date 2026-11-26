@@ -1,41 +1,127 @@
-👋 Bienvenue sur mon GitHub !
+<div align="center">
+  <img src="assets/hero.svg" width="100%" alt="Salut, moi c'est Rayane — développeur full-stack freelance, mods GTA V et serveurs Minecraft" />
 
-📖 **À propos de moi**
+  <br />
 
-Je suis **Sokri Rayane**, un jeune développeur passionné de 19 ans avec un bac. J'adore explorer de nouvelles technologies, créer des jeux, des applications, et optimiser les performances avec Python.
+  <a href="https://github.com/Sokri-Rayane?tab=followers"><img src="https://img.shields.io/github/followers/Sokri-Rayane?label=Abonn%C3%A9s&style=for-the-badge&color=6366f1&logo=github" alt="Abonnés" /></a> <img src="https://komarev.com/ghpvc/?username=Sokri-Rayane&label=Vues%20du%20profil&color=0ea5e9&style=for-the-badge" alt="Vues du profil" /> <img src="https://img.shields.io/badge/Disponible-missions-22c55e?style=for-the-badge" alt="Disponible pour des missions" />
+</div>
 
-💻 **Compétences techniques**
+<img src="assets/defilant.svg" width="100%" alt="Technologies" />
 
-Langages principaux : PHP, Python (optimisation, jeux, applications bureautiques), Java, JavaScript, HTML, CSS
+<img src="assets/terminal.svg" width="100%" alt="Profil en ligne de commande" />
 
-Bases en : C, C#, C++
+<img src="assets/divider.svg" width="100%" />
 
-Frameworks & outils : React, PocketMine-MP (Minecraft), Git
+## 🎮 Gaming &amp; modding
 
-🌟 **Projets principaux**
+<table>
+  <tr>
+    <td colspan="2" align="center"><img src="assets/carte-nexus.svg" width="50%" alt="NEXUS — plateforme multijoueur GTA V, en développement, projet privé" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/carte-gta.svg" width="100%" alt="Mods GTA V" /></td>
+    <td width="50%"><img src="assets/carte-dracora.svg" width="100%" alt="Dracora — serveur Minecraft Bedrock" /></td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center"><img src="assets/carte-minecraft-java.svg" width="50%" alt="Serveurs Minecraft Java" /></td>
+  </tr>
+</table>
 
- - **FPS en ligne avec React**
-Un jeu de tir à la première personne développé avec React et JavaScript, avec gestion des animations et des interactions en temps réel.
+<details>
+<summary><b>🕹️ Clique pour voir ce que je fais côté jeux</b></summary>
+<br />
 
- - **Plugins pour PocketMine-MP**
-Développement de plugins en PHP pour Minecraft: Bedrock Edition, incluant des systèmes complexes comme un marché et une gestion des rangs.
+| Univers | Ce que je construis | Outils |
+|---|---|---|
+| 🎮 **NEXUS** | Une plateforme multijoueur pour GTA V, dans l'esprit de FiveM : serveurs, ressources, comptes joueurs, lanceur. *Projet privé, en développement.* | C++, Lua, C# |
+| 🚓 **GTA V** | Mods et scripts, serveur coopératif RageCoop, missions, véhicules, interfaces en jeu | Lua, C#/.NET, OpenIV |
+| 🐉 **Minecraft Bedrock** | Dracora : plugins PHP (PocketMine/Altay), IA des mobs, armures et dragons, modèles 3D, bot Discord | PHP, Blockbench, Node.js |
+| ⛏️ **Minecraft Java** | Serveurs, plugins, maps PvP, interfaces et économie en jeu | Java, Paper |
 
- - **Jeux et applications en Python**
-Création de jeux et d’applications bureautiques, et optimisation des performances de ces projets à l’aide de Python.
+<p>
+  <img src="https://img.shields.io/badge/GTA%20V-mods-0b0b0b?style=for-the-badge&logo=rockstargames&logoColor=white" alt="GTA V" />
+  <img src="https://img.shields.io/badge/FiveM-style-f40552?style=for-the-badge" alt="FiveM" />
+  <img src="https://img.shields.io/badge/Minecraft-Java%20%26%20Bedrock-62b47a?style=for-the-badge" alt="Minecraft" />
+  <img src="https://img.shields.io/badge/Blockbench-3D-1e93d9?style=for-the-badge" alt="Blockbench" />
+</p>
+</details>
 
- - **Sites web dynamiques**
-Conception et développement de sites web réactifs avec des technologies modernes comme PHP et React.
+<img src="assets/divider.svg" width="100%" />
 
-  🔧 **Ce sur quoi je travaille actuellement**
-  
- - Améliorer mes compétences en C# et C++.
+## 🚀 Sites &amp; applis
 
- - Créer des jeux et applications en Python plus avancés.
+<table>
+  <tr>
+    <td width="50%"><img src="assets/carte-sites.svg" width="100%" alt="Plus de 30 sites livrés" /></td>
+    <td width="50%"><img src="assets/carte-kiroul.svg" width="100%" alt="Kiroul" /></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="assets/carte-fitlyo.svg" width="100%" alt="Fitlyo" /></td>
+    <td width="50%"><img src="assets/carte-reelkit.svg" width="100%" alt="Reel Kit MCP" /></td>
+  </tr>
+</table>
 
- - Explorer l’intelligence artificielle et l'appliquer à des projets personnels.
+<details>
+<summary><b>🌐 Clique pour voir les types de sites que je livre</b></summary>
+<br />
 
-  📫 **Comment me contacter**
-  
-Email : **[rayanesokri0@gmail.com]**
+- 🍽️ Restaurants et traiteurs : carte, réservation, avis clients
+- 🏨 Hôtels : chambres, galerie, réservation
+- 🔧 Artisans : devis en ligne, réalisations, zone d'intervention
+- 💇 Beauté et coiffure : prestations, rendez-vous
+- 🚗 Location de voitures : catalogue, réservation, paiement
+- 🏢 Applications métier : CRM, gestion, tableaux de bord
 
-  🚀 Let's build something great together!
+Tous en **Next.js**, rapides sur mobile, pensés pour Google.
+</details>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 📊 En chiffres
+
+<img src="assets/chiffres.svg" width="100%" alt="576 pull requests fusionnées" />
+
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sokri-Rayane&theme=tokyonight&hide_border=true&locale=fr" width="49%" alt="Série de contributions" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Sokri-Rayane&theme=tokyo-night&hide_border=true&area=true" width="49%" alt="Activité" />
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🌍 Open source
+
+| Projet | Contribution | Statut |
+|---|---|---|
+| [commune](https://github.com/Haseeb-MernStack/commune) | [#190](https://github.com/Haseeb-MernStack/commune/pull/190) · [#232](https://github.com/Haseeb-MernStack/commune/pull/232) · [#233](https://github.com/Haseeb-MernStack/commune/pull/233) | ✅ fusionnées |
+| [MiniSearch](https://github.com/felladrin/MiniSearch) | [#3223](https://github.com/felladrin/MiniSearch/pull/3223) | ✅ fusionnée |
+| [nanocoder](https://github.com/Nano-Collective/nanocoder) · [Motifcode](https://github.com/TaewoooPark/Motifcode) · [vite](https://github.com/vitejs/vite) | en cours | 🔄 en relecture |
+
+<img src="assets/divider.svg" width="100%" />
+
+## 🛠️ Stack
+
+<div align="center">
+
+**Web &amp; mobile**<br />
+<img src="https://skillicons.dev/icons?i=ts,js,nextjs,react,nodejs,express,tailwind,html,css&perline=9" alt="Web" />
+
+**Bases de données &amp; cloud**<br />
+<img src="https://skillicons.dev/icons?i=postgres,prisma,mongodb,redis,supabase,docker,vercel,cloudflare,linux&perline=9" alt="Données et cloud" />
+
+**Jeux, mods &amp; systèmes**<br />
+<img src="https://skillicons.dev/icons?i=cpp,cs,dotnet,lua,java,php,python,blender,discord&perline=9" alt="Jeux et systèmes" />
+
+**Outils**<br />
+<img src="https://skillicons.dev/icons?i=git,github,githubactions,vscode,visualstudio,figma,powershell,bash,npm&perline=9" alt="Outils" />
+
+</div>
+
+<img src="assets/divider.svg" width="100%" />
+
+## 📫 Me contacter
+
+<div align="center">
+  <a href="mailto:rayanesokri0@gmail.com"><img src="https://img.shields.io/badge/E--mail-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a> <a href="https://github.com/Sokri-Rayane"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a78bfa,100:34d399&height=120&section=footer&animation=twinkling" width="100%" />

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="fond" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#111a35"/>
+    </linearGradient>
+    <linearGradient id="titre" x1="0" x2="1">
+      <stop offset="0" stop-color="#7dd3fc"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="b1"><stop offset="0" stop-color="#6366f1" stop-opacity=".55"/><stop offset="1" stop-color="#6366f1" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b2"><stop offset="0" stop-color="#10b981" stop-opacity=".45"/><stop offset="1" stop-color="#10b981" stop-opacity="0"/></radialGradient>
+    <clipPath id="arrondi"><rect width="1200" height="320" rx="22"/></clipPath>
+  </defs>
+  <style>
+    .t{font:800 64px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:url(#titre)}
+    .sub{font:500 30px 'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#cbd5e1}
+    .petit{font:500 18px 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, monospace;fill:#64748b}
+    .blob1{animation:flotte 9s ease-in-out infinite}
+    .blob2{animation:flotte 11s ease-in-out infinite reverse}
+    .main{transform-origin:890px 128px;animation:salut 2.4s ease-in-out infinite}
+    .curseur{animation:clign 1s steps(1) infinite}
+    .ecrit{animation:ecrire 2.2s steps(26) 1 both}
+    .point{animation:pulse 2s ease-in-out infinite}
+    .s0{animation:cycle 18s infinite;animation-delay:0s;opacity:0}.s1{animation:cycle 18s infinite;animation-delay:3s;opacity:0}.s2{animation:cycle 18s infinite;animation-delay:6s;opacity:0}.s3{animation:cycle 18s infinite;animation-delay:9s;opacity:0}.s4{animation:cycle 18s infinite;animation-delay:12s;opacity:0}.s5{animation:cycle 18s infinite;animation-delay:15s;opacity:0}
+    @keyframes cycle{0%{opacity:0;transform:translateY(12px)}3%,13.7%{opacity:1;transform:none}16.7%,100%{opacity:0;transform:translateY(-12px)}}
+    @keyframes flotte{0%,100%{transform:translate(0,0)}50%{transform:translate(60px,30px)}}
+    @keyframes salut{0%,60%,100%{transform:rotate(0)}10%,30%{transform:rotate(16deg)}20%,40%{transform:rotate(-8deg)}}
+    @keyframes clign{50%{opacity:0}}
+    @keyframes ecrire{from{width:0}to{width:640px}}
+    @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
+  </style>
+  <g clip-path="url(#arrondi)">
+    <rect width="1200" height="320" fill="url(#fond)"/>
+    <circle class="blob1" cx="980" cy="70" r="260" fill="url(#b1)"/>
+    <circle class="blob2" cx="220" cy="300" r="240" fill="url(#b2)"/>
+    <g opacity=".07" stroke="#94a3b8">
+      <line x1="0" y1="0" x2="0" y2="320"/><line x1="60" y1="0" x2="60" y2="320"/><line x1="120" y1="0" x2="120" y2="320"/><line x1="180" y1="0" x2="180" y2="320"/><line x1="240" y1="0" x2="240" y2="320"/><line x1="300" y1="0" x2="300" y2="320"/><line x1="360" y1="0" x2="360" y2="320"/><line x1="420" y1="0" x2="420" y2="320"/><line x1="480" y1="0" x2="480" y2="320"/><line x1="540" y1="0" x2="540" y2="320"/><line x1="600" y1="0" x2="600" y2="320"/><line x1="660" y1="0" x2="660" y2="320"/><line x1="720" y1="0" x2="720" y2="320"/><line x1="780" y1="0" x2="780" y2="320"/><line x1="840" y1="0" x2="840" y2="320"/><line x1="900" y1="0" x2="900" y2="320"/><line x1="960" y1="0" x2="960" y2="320"/><line x1="1020" y1="0" x2="1020" y2="320"/><line x1="1080" y1="0" x2="1080" y2="320"/><line x1="1140" y1="0" x2="1140" y2="320"/><line x1="1200" y1="0" x2="1200" y2="320"/>
+      <line x1="0" y1="0" x2="1200" y2="0"/><line x1="0" y1="60" x2="1200" y2="60"/><line x1="0" y1="120" x2="1200" y2="120"/><line x1="0" y1="180" x2="1200" y2="180"/><line x1="0" y1="240" x2="1200" y2="240"/><line x1="0" y1="300" x2="1200" y2="300"/>
+    </g>
+  </g>
+  <text class="petit" x="80" y="70">~/rayane $ whoami</text>
+  <text class="t" x="80" y="150">Salut, moi c'est Rayane</text>
+  <text class="main" x="862" y="150" font-size="58">👋</text>
+  <text class="sub s0" x="80" y="214">Développeur full-stack freelance</text><text class="sub s1" x="80" y="214">Next.js · TypeScript · Node · PostgreSQL</text><text class="sub s2" x="80" y="214">Applis web &amp; mobile pour les entreprises</text><text class="sub s3" x="80" y="214">Agents IA, automatisation, MCP</text><text class="sub s4" x="80" y="214">Mods GTA V · FiveM · RageCoop</text><text class="sub s5" x="80" y="214">Serveurs Minecraft Java &amp; Bedrock</text>
+  <rect class="curseur" x="80" y="236" width="14" height="4" fill="#34d399"/>
+  <g transform="translate(80 270)">
+    <circle class="point" cx="7" cy="-6" r="6" fill="#22c55e"/>
+    <text x="22" y="0" font-family="'Segoe UI', system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif" font-size="17" fill="#94a3b8">Disponible pour de nouvelles missions · France &amp; Algérie · à distance</text>
+  </g>
+</svg>
