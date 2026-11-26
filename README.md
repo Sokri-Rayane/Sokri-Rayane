@@ -121,7 +121,7 @@ Tous en **Next.js**, rapides sur mobile, pensés pour Google.
 ## 📫 Me contacter
 
 <div align="center">
-  <a href="mailto:rayanesokri0@gmail.com"><img src="https://img.shields.io/badge/E--mail-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a> <a href="https://github.com/Sokri-Rayane"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="mailto:rayanesokri0@gmail.com"><img src="https://img.shields.io/badge/E--mail-ea4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a> <a href="https://github.com/Sokri-Rayane"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a> <a href="https://www.fiverr.com/rayane_sokri"><img src="https://img.shields.io/badge/Fiverr-me%20trouver-1dbf73?style=for-the-badge&logo=fiverr&logoColor=white" alt="Fiverr" /></a>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a78bfa,100:34d399&height=120&section=footer&animation=twinkling" width="100%" />
