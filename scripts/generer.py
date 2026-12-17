@@ -250,6 +250,6 @@ carte("Sites web", "Plus de 30 sites vitrines livrés :|restaurants, hôtels, ar
 ecrire("defilant.svg", defilant(["TypeScript", "Next.js", "React Native", "Node.js", "PostgreSQL", "C++", "C# / .NET",
                                  "Lua", "PHP", "Java", "Python", "FiveM", "RageCoop", "PocketMine", "Paper",
                                  "Blockbench", "Discord.js", "Docker", "MCP", "IA"]))
-ecrire("chiffres.svg", chiffres([("576", "pull requests fusionnées"), ("7", "dépôts contribués"),
-                                  ("4", "PR open source acceptées"), ("30+", "sites et applis livrés")]))
+ecrire("chiffres.svg", chiffres([("634", "pull requests fusionnées"), ("7", "dépôts contribués"),
+                                  ("26", "PR open source acceptées"), ("30+", "sites et applis livrés")]))
 print("ok", sorted(p.name for p in ASSETS.iterdir()))

@@ -79,7 +79,7 @@ Tous en **Next.js**, rapides sur mobile, pensés pour Google.
 
 ## 📊 En chiffres
 
-<img src="assets/chiffres.svg" width="100%" alt="576 pull requests fusionnées" />
+<img src="assets/chiffres.svg" width="100%" alt="634 pull requests fusionnées" />
 
 <div align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=Sokri-Rayane&theme=tokyonight&hide_border=true&locale=fr" width="49%" alt="Série de contributions" />
@@ -92,9 +92,10 @@ Tous en **Next.js**, rapides sur mobile, pensés pour Google.
 
 | Projet | Contribution | Statut |
 |---|---|---|
-| [commune](https://github.com/Haseeb-MernStack/commune) | [#190](https://github.com/Haseeb-MernStack/commune/pull/190) · [#232](https://github.com/Haseeb-MernStack/commune/pull/232) · [#233](https://github.com/Haseeb-MernStack/commune/pull/233) | ✅ fusionnées |
-| [MiniSearch](https://github.com/felladrin/MiniSearch) | [#3223](https://github.com/felladrin/MiniSearch/pull/3223) | ✅ fusionnée |
-| [nanocoder](https://github.com/Nano-Collective/nanocoder) · [Motifcode](https://github.com/TaewoooPark/Motifcode) · [vite](https://github.com/vitejs/vite) | en cours | 🔄 en relecture |
+| [commune](https://github.com/Haseeb-MernStack/commune) | **21 PR** : migration Mongoose 9 ([#678](https://github.com/Haseeb-MernStack/commune/pull/678)), codes d'erreur stables ([#667](https://github.com/Haseeb-MernStack/commune/pull/667)), cache ETag/304 ([#486](https://github.com/Haseeb-MernStack/commune/pull/486)), pagination par curseur ([#661](https://github.com/Haseeb-MernStack/commune/pull/661)), accessibilité, retours optimistes… ([toutes](https://github.com/Haseeb-MernStack/commune/pulls?q=is%3Apr+author%3ASokri-Rayane+is%3Amerged)) | ✅ fusionnées |
+| [MiniSearch](https://github.com/felladrin/MiniSearch) | [#3223](https://github.com/felladrin/MiniSearch/pull/3223) · [#3248](https://github.com/felladrin/MiniSearch/pull/3248) | ✅ fusionnées |
+| [nanocoder](https://github.com/Nano-Collective/nanocoder) | [#2410](https://github.com/Nano-Collective/nanocoder/pull/2410) · [#2522](https://github.com/Nano-Collective/nanocoder/pull/2522) · [#2518](https://github.com/Nano-Collective/nanocoder/pull/2518) | ✅ 2 fusionnées · 🔄 1 en relecture |
+| [Motifcode](https://github.com/TaewoooPark/Motifcode) | [#81](https://github.com/TaewoooPark/Motifcode/pull/81) | ✅ fusionnée |
 
 <img src="assets/divider.svg" width="100%" />
 
